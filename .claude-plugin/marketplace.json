@@ -1,0 +1,25 @@
+{
+  "name": "claude-whatsapp-business-skills",
+  "description": "Free Claude Code skills for the official WhatsApp Business Platform as of December 2026: Cloud API setup and limits, the 24-hour window and pricing, templates, webhooks, interactive messages and Flows, and why unofficial libraries get numbers banned.",
+  "owner": {
+    "name": "Viprasol Tech",
+    "url": "https://viprasol.com"
+  },
+  "plugins": [
+    {
+      "name": "whatsapp-business",
+      "source": "./plugins/whatsapp-business",
+      "description": "6 skills: cloud-api-setup, messaging-rules-pricing, message-templates, webhooks, interactive-flows-media and official-vs-unofficial, with a tested template linter and webhook signature checker.",
+      "category": "development",
+      "tags": [
+        "whatsapp",
+        "whatsapp-cloud-api",
+        "whatsapp-business",
+        "webhooks",
+        "templates",
+        "meta",
+        "messaging"
+      ]
+    }
+  ]
+}

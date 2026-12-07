@@ -1,0 +1,26 @@
+{
+  "name": "whatsapp-business",
+  "displayName": "WhatsApp Business",
+  "version": "1.0.0",
+  "description": "Claude Code skills for the official WhatsApp Business Platform as it stands in December 2026: Cloud API setup (On-Prem gone, Graph v27, the new account model, BSUIDs), portfolio messaging limits and throughput, the 24-hour window and per-message pricing including the October 2026 service-message charges and the move to the Marketing Messages API, templates and their rejection rules, signed webhooks, interactive messages, Flows encryption and media limits, and the risks of unofficial libraries.",
+  "author": {
+    "name": "Viprasol Tech",
+    "email": "support@viprasol.com",
+    "url": "https://viprasol.com"
+  },
+  "homepage": "https://github.com/Viprasol-Tech/claude-whatsapp-business-skills",
+  "repository": "https://github.com/Viprasol-Tech/claude-whatsapp-business-skills",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-cloud-api",
+    "whatsapp-business-api",
+    "whatsapp-templates",
+    "whatsapp-webhooks",
+    "whatsapp-flows",
+    "meta",
+    "chatbot",
+    "customer-messaging",
+    "claude-code-skills"
+  ]
+}
