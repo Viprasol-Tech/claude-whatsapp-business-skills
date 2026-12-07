@@ -136,6 +136,7 @@ most valuable contribution: pricing and limits changed several times in
 2025-2026. See [CONTRIBUTING.md](CONTRIBUTING.md) and run
 `python tests/validate_repo.py` before opening a PR. More free Claude Code
 packs from Viprasol:
+[claude-freqtrade-skills](https://github.com/Viprasol-Tech/claude-freqtrade-skills) ·
 [claude-telegram-bot-skills](https://github.com/Viprasol-Tech/claude-telegram-bot-skills) ·
 [claude-voice-agent-skills](https://github.com/Viprasol-Tech/claude-voice-agent-skills) ·
 [claude-india-stack-skills](https://github.com/Viprasol-Tech/claude-india-stack-skills) ·
