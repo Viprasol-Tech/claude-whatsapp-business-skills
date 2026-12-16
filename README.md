@@ -2,7 +2,9 @@
 
 <img src=".github/social-preview.png" alt="Claude WhatsApp Business Skills: Claude Code skills for the official WhatsApp Business Platform." width="100%">
 
-### Claude Code skills for the official WhatsApp Business Platform, current to December 2026
+# Claude WhatsApp Business API Skills: Templates, Webhooks and Flows
+
+Claude Code skills for the official WhatsApp Business Platform, current to December 2026.
 
 **Cloud API setup · 24-hour window and pricing · templates that get approved · signed webhooks · buttons, lists and Flows · why unofficial libraries get numbers banned**<br>
 Service messages are billed since October 2026, marketing moves to a new API by 2027, phone numbers can be hidden. Your integration needs to know.
@@ -13,7 +15,7 @@ Service messages are billed since October 2026, marketing moves to a new API by 
 [![Skills](https://img.shields.io/badge/skills-6-765820?style=for-the-badge)](#-whats-inside)
 [![CI](https://img.shields.io/github/actions/workflow/status/Viprasol-Tech/claude-whatsapp-business-skills/ci.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/Viprasol-Tech/claude-whatsapp-business-skills/actions/workflows/ci.yml)
 
-[Quick start](#-quick-start) · [What's inside](#-whats-inside) · [Examples](#-just-ask) · [Scripts](#-bundled-scripts) · [Changelog](CHANGELOG.md)
+[Quick start](#-quick-start) · [What's inside](#-whats-inside) · [Examples](#-just-ask) · [Scripts](#-bundled-scripts) · [Questions](#-questions-people-ask) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -63,7 +65,15 @@ Want every Viprasol plugin? Add the [Viprasol marketplace](https://github.com/Vi
 `claude plugin marketplace add Viprasol-Tech/claude-plugins`, then
 `claude plugin install <plugin>@viprasol`.
 
-**Option B: installer** (copies the skills to `~/.claude/skills`, replacing
+**Option B: the open `skills` installer** ([skills.sh](https://skills.sh), needs Node.js)
+
+```bash
+npx skills add Viprasol-Tech/claude-whatsapp-business-skills --agent claude-code
+```
+
+Choose all skills when it asks: some of them share a script.
+
+**Option C: installer** (copies the skills to `~/.claude/skills`, replacing
 any existing skills with the same names)
 
 ```bash
@@ -108,6 +118,30 @@ window IN.222: CLOSED: send an approved template (closes 2026-12-05 13:13 UTC)
 so the tool keys customers by their business-scoped user ID.
 `wa_webhook.py verify` checks `X-Hub-Signature-256` over the raw body with
 `WA_APP_SECRET` from your environment.
+
+## ❓ Questions people ask
+
+### Why does WhatsApp Cloud API return error 131047?
+
+Error 131047 means more than 24 hours have passed since the user last wrote. Free-form messages fail with 131047 outside the 24-hour customer service window. Send an approved template instead. Each new customer message resets the window.
+[More on this](plugins/whatsapp-business/skills/messaging-rules-pricing/SKILL.md)
+
+### What do WhatsApp Cloud API errors 130429 and 131056 mean?
+
+As of December 2026, error 130429 means the number hit its throughput limit: 80 messages per second per number by default, up to 1,000 by automatic upgrade. Error 131056 means too many messages went to the same user: about 1 message every 6 seconds, with short bursts allowed.
+[More on this](plugins/whatsapp-business/skills/cloud-api-setup/SKILL.md)
+
+### Can I still send marketing messages through WhatsApp Cloud API after 2027?
+
+No. Cloud API stops supporting marketing messages on 13 October 2027, and accounts created on or after 13 April 2027 cannot send marketing through it at all. Build new marketing sends on the Marketing Messages API, which has been generally available since November 2025.
+[More on this](plugins/whatsapp-business/skills/messaging-rules-pricing/SKILL.md)
+
+### Is it safe to use whatsapp-web.js or Baileys on a business number?
+
+No. WhatsApp's Terms of Service forbid bulk messaging, auto-messaging and accessing the service through unauthorised automated means. An unofficial client on a business number can be detected and banned at any time, losing the number and its chat history, and there is no support or appeal path for automated use.
+[More on this](plugins/whatsapp-business/skills/official-vs-unofficial/SKILL.md)
+
+Answers come from the linked skills, checked in November and December 2026. Rules, fees and limits change, so confirm one before you rely on it.
 
 ## 🗂️ Repository layout
 
